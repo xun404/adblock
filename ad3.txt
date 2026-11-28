@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: 8bs5WDFLqdN2y3CggtLhmw
+! Checksum: 0Bb6VsZoRXMTccNVf9THtQ
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202611282128
-! Last Modified: 2026年11月28日 21:28
+! Version: 202611290514
+! Last Modified: 2026年11月29日 05:14
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1325,6 +1325,7 @@ newduba.cn###jq_youxi
 ||7tbs5iz3q6.com^
 ||awej1m7rwu.com^
 ||epfbzwz7ni.com^
+||qixw9yf7wy.com^
 ||s2glduwz1.com^
 ||quadrant59.com^
 ||ve9gs6j44.com^
@@ -10078,6 +10079,8 @@ meijutt.*/js/pcjs/
 ||jgwxs.com/images/sim.
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
+mousetester.cn##.sb
+mousetester.cn##.promos
 wenshushu.cn##.not-tree > .mer-item
 szxx.com.cn###A0
 szxx.com.cn###A1
@@ -73361,6 +73364,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 @@||cdn.deviceinf.com^$domain=etail.market
 @@||cdn.engagement.coremedia.cloud^$domain=flytap.com
 @@||cdn.evgnet.com/beacon/homedepotofcainc/engage/scripts/evergage.min.js$script,domain=homedepot.ca
+@@||cdn.evgnet.com/beacon/pvrltd/pvr_prod/scripts/evergage.min.js$script,domain=inoxmovies.com
 @@||cdn.facil-iti.app/tags/faciliti-tag.min.js$script,domain=apec.fr|kyoto.travel
 @@||cdn.getblueshift.com/blueshift.js$script,domain=rentcafe.com
 @@||cdn.heapanalytics.com^$script,domain=libertymutual.com
