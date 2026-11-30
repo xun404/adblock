@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: KzI6QngbyzZQeUXi3ScSpQ
+! Checksum: 8D0x0nSRL9TNhZxXCCSlfA
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202611301052
-! Last Modified: 2026年11月30日 10:52
+! Version: 202611302215
+! Last Modified: 2026年11月30日 22:15
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1318,6 +1318,10 @@ newduba.cn###jq_youxi
 ||rfi50ystf0.com^
 ||58nr3b795t.com^
 ||r3qyp7j9t4.com^
+||e9569c4ylc.com^
+||injsbwqug6.com^
+||vptosc3zro.com^
+||hh0vv1yh7i.com^
 ||p8v8ww8rs.com^
 ||mmawgksv3.com^
 ||7kyqz7yew.com^
@@ -10092,6 +10096,8 @@ meijutt.*/js/pcjs/
 ||yxxq59.cc/static/images/ads/
 ||qzhyc.com.cn/g.
 ||jgwxs.com/images/sim.
+||dalao.net/lunbo/lbgj.
+||dalao.net/ggcj/ads.
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
 mousetester.cn##.sb
@@ -21469,7 +21475,6 @@ m.babytree.com##script + a[class]
 /InsightTrk/tracker.do?
 /insitemetrics/uRMJ/ujutilv2sll.js
 /instantpage.js
-/instart.js
 /intake/v2/rum.js
 /interaction/beacon
 /intercept/intercept.js
@@ -22604,7 +22609,6 @@ m.babytree.com##script + a[class]
 /tc_analytics.min.js
 /tccl.min.js
 /tck/gif/*
-/teal-comscore-
 /teal-gcianalytics-
 /TeaLeaf.js
 /tealeaf.min.js
@@ -22707,6 +22711,7 @@ m.babytree.com##script + a[class]
 /track_pixel?
 /track_proxy?
 /track_stat?
+/track_ua.gif?
 /track_video.php?id=
 /track_visit.js
 /track_visit?
@@ -22737,7 +22742,6 @@ m.babytree.com##script + a[class]
 /tracking/airdog
 /tracking/common.html
 /tracking/cookies?
-/tracking/digitaldata.js
 /tracking/events/*
 /tracking/events?
 /tracking/freewheel/*
@@ -22759,7 +22763,6 @@ m.babytree.com##script + a[class]
 /tracking?referrer
 /Tracking?t=
 /tracking?vs=
-/tracking_id_
 /tracking_pixel
 /tracking_unitary/*
 /trackingApi?type=
@@ -22768,8 +22771,6 @@ m.babytree.com##script + a[class]
 /trackingCode.js
 /trackingcookies.
 /trackingDTM.js
-/trackingEventsBlocks/*
-/trackingFooter.js
 /trackingGA.js
 /TrackingHandler.js
 /trackingheader.js
@@ -23084,7 +23085,6 @@ m.babytree.com##script + a[class]
 /wtrack?event=
 /wup?cid=
 /wwwcount.cgi?
-/wxhawkeye.js
 /wysistat.js
 /x.gif?
 /x0k461/e6c1b/xc9
@@ -23143,6 +23143,7 @@ m.babytree.com##script + a[class]
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
+://dd.*/tags.js
 ://dwh-prod.*/de.npg/
 ://elqtrk.
 ://fallback.*/collector
@@ -28628,6 +28629,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdnma.com/apps/capture.js
 ||cdnplanet.com/static/rum/rum.js
 ||cdns.brsrvr.com^
+||cdnweb.aoscdn.com/wxhawk.js
 ||cdp.sph.com.sg/activation/activation.js
 ||ceros.com/a?data
 ||cert.tryggehandel.net/ping
