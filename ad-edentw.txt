@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: /M6AyywouvbUQUF4aCgsEg
+! Checksum: 3+Vsb/kVZj6DjxJsWk2uGQ
 ! Title: edentwCustom
 ! Expires: 12 hours
-! Version: 202612050350
-! Last Modified: 2026年12月05日 03:50
+! Version: 202612051035
+! Last Modified: 2026年12月05日 10:35
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -4925,8 +4925,6 @@ otomoto.*#?#[data-testid="financing-widget-simulator-entrypoint"]:has(span:has-t
 otomoto.*,otodom.*#$#abort-on-property-read Baxter.targeting.ad_price; abort-on-property-read Baxter.targeting.ad_title; override-property-read Baxter.targeting emptyObj;
 otodom.*#$#hide-if-matches-xpath './/div[style[contains(text(), "Reklama")]]'
 otodom.*#$#hide-if-matches-xpath './/div[@*[starts-with(name(), "data-") and contains(., "baxter-slot")]]/parent::div[@*[starts-with(name(), "data-") and contains(.,"AdUnit") or contains(.,"SidebarAdContainer")]]'
-! #RM-117
-pinterest.*#$#json-prune 'jsonpath($.resource_response.data[?(@.id>":")]) jsonpath($.resource_response.data.results[?(@.id>":")]) jsonpath($.initialReduxState.resources.*.*.data[?(@.id>":")]) jsonpath($.initialReduxState.resources.*.*.data.results[?(@.id>":")]) jsonpath($.initialReduxState.pins[?(@.id>":")])'
 ! #RM-167
 ! HP&PP
 tokopedia.com#$#hide-if-contains /^Ad$/ 'div[data-testid^="divProductGrid"], div[data-testid^="divProduct"]>div' 'div>div[class][data-testid][data-action]>div[data-testid] a span[data-testid]'

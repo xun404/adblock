@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: yG4SKoQqjTIwq1nMpXLorQ
+! Checksum: 9VmX59mm7mzVM3VaVfoLqw
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612050350
-! Last Modified: 2026年12月05日 03:50
+! Version: 202612051035
+! Last Modified: 2026年12月05日 10:35
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1314,6 +1314,12 @@ newduba.cn###jq_youxi
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
+||trouble54.com^
+||t2at47l6r.com^
+||jixgylusaz.icu^
+||igidx20u6.com^
+||atuxgizstgpwkl.com^
+||3fqhf6ti2.com^
 ||wsbjknoa.com^
 ||elbbpqdwh2.com^
 ||gv0c5bmz8u.com^
@@ -18356,7 +18362,6 @@ _box_ad_
 /loooyu.js
 /shenmago_download_app_
 /source/plugin/yw_alertlogin/*
-/tb/_/video_frs_head_
 /tencentvideo/script/webtips/*
 /tianya_recommend?
 /to8to_pc/chunks/slide_and_popup_
@@ -18456,7 +18461,6 @@ _box_ad_
 ||baidu.dj/u/upan/you.html
 ||baike.com/newtop/news.html
 ||bdstatic.com/searchbox/icms/searchbox/img/*.jpg
-||bdstatic.com/tb/img/icon_coo_operation_
 ||bendibao.com/weixin_
 ||bestpush.pconline.com.cn^
 ||betteredu.net/js/pop_tuiguang_
@@ -18833,7 +18837,9 @@ _box_ad_
 ||bilinovel.com/scripts/m7lk48m5hgztxn.
 ||uiadmin.net/uview-plus/assets/js/3.1b3a95a0.
 ||eastmoney.com/trade/fundfavortonglan.
+||bon.qq.com/bon
 !------------------------Specific element hiding rules------------------------!
+news.qq.com###content-right > div > div[style]:last-child
 55188.com###recommended-by-admin
 eastmoney.com##p > a[href*="acttg.eastmoney.com"]
 5eplay.com##footer
@@ -19210,7 +19216,6 @@ qingwk.com##.c-meiqia-wrapper
 qingwk.com##.l-index-activity-entrance
 qingwk.com##.l-red-packet
 51offer.com###rightFu
-baidu.com##.bottom-guide
 5888.tv###code_img
 5888.tv##.footer_fixed
 99meijutv.com##.follow-qrcode
@@ -19464,7 +19469,6 @@ miercn.com###foot_return_foot
 xtuan.com###foot_zhaobiao_bar
 smzdm.com###footer_layer
 7808.cn###force-popup
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###forum_recommend
 eastmoney.com###fp1
 house365.com###ft-login
 goodcome.com.tw###fulljad
@@ -19522,15 +19526,12 @@ finance.sina.com.cn###ny-link-r0
 autohome.com.cn###packetsWrap
 neihanshequ.com###pageletBottomBanner
 neihanshequ.com###pageletTopBanner
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###pagelet_frs-aside\/pagelet\/hottopic
 kaopu001.com###pokemon
 52wmb.com###popContent
 wbiao.cn###popupImgCorner
 acfun.cn###prompt-box
 infoq.com###psa-note
 hao.360.com###pushbar-festival
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###questionnaire_bg
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###questionnaire_contianer
 blog.163.com###r_m163news
 blog.163.com###r_mlofteriframe
 blog.163.com###r_mlofteriframe2
@@ -19565,7 +19566,6 @@ ifeng.com###upApp2
 51cto.com###upopbox_mid
 tw.yahoo.com###util-top-promotion
 fydisk.com###vbox
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###video_aside
 ithome.com###wapddfda21
 qudao.com###wechat
 360.cn###weishi-alert
@@ -19636,7 +19636,6 @@ pinggu.org##.banner2015
 sina.com.cn##.blk_APP_JSl
 sina.com.cn##.blk_APP_JSr
 163.com##.bobo-area
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.bonus_forum_aside
 tianya.cn##.book-box
 douban.com##.bottom_ad_download
 to8to.com##.bottom_slide_box
@@ -19663,8 +19662,6 @@ rrjc.com##.coupletbox
 yahoo.com##.crazyad
 taoguba.com.cn##.ct_app
 youdao.com##.dialog-guide-download
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.dialogJ.umoney-promotion-dialog
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.dialogJmodal
 youdao.com##.dict-dl
 163.com##.doc-footer-wrapper
 douyu.com##.double-festival-pop
@@ -19847,14 +19844,12 @@ miaopai.com,renren.com##.swiper-container
 touzi.com##.tck-cover
 sogou.com##.tg-box-1
 zhcw.com##.tgtc
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.thread_recommend
 jiankang.com##.three_hot
 jianshu.com##.top
 163.com,zybang.com##.top-banner
 btime.com##.top-bar
 sogou.com##.top_adv_wrap
 zybang.com##.top_download
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.topic_list_box
 renren.com##.toplive
 163.com##.topnav_ad
 kuwo.cn##.tuiguang
@@ -22064,7 +22059,6 @@ m.babytree.com##script + a[class]
 /pixel/view?
 /pixel/visit?
 /pixel2.gif?
-/pixel?clientId=
 /pixel?tag=
 /pixel_identifier.js
 /pixel_iframe.php
@@ -25837,7 +25831,6 @@ omni.soundestlink.com$image
 ||pages05.net^$third-party
 ||pagesense.io^$third-party
 ||pageview.click^$third-party
-||pandect.es^$third-party
 ||parametre.online^$third-party
 ||parklogic.com^$third-party
 ||parrable.com^$third-party
@@ -30746,6 +30739,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tag.getamigo.io^
 ||tag.imagino.com^
 ||tag.lexer.io^
+||tag.lifmo.ai^
 ||tag.mtrcs.samba.tv^
 ||tag.myplay.com^
 ||tag.pearldiver.io^
