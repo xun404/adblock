@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: qtEElwOvfzOYO0Ww42SyYg
+! Checksum: QSnlh0jV5414mX2jh0XZOQ
 ! Title: edentwCustom
 ! Expires: 12 hours
-! Version: 202612150153
-! Last Modified: 2026年12月15日 01:53
+! Version: 202612152218
+! Last Modified: 2026年12月15日 22:18
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -529,6 +529,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||admonishdecisiveyetnow.com^
 ||adorablebass.com^
 ||adorablebonnet.biz^
+||adorablecheese.org^
 ||adorableflag.com^
 ||adorableorchid.com^
 ||adorableplate.org^
@@ -591,6 +592,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||angrilybefore.com^
 ||annualrallybran.com^
 ||antelopespice.com^
+||antiquesbid.com^
 ||aridround.com^
 ||aroundsadly.com^
 ||aroundveinfixed.com^
@@ -614,10 +616,13 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||astrideentire.com^
 ||athwartwhoafat.com^
 ||atopooflumpy.com^
+||attiregarden.com^
 ||auroraviolet.biz^
+||autothrills.com^
 ||awarebeam.mobi^
 ||awareroad.info^
 ||awaretomato.com^
+||awesomemusic.org^
 ||awesomeoval.info^
 ||awesomeoval.me^
 ||badgerflower.mobi^
@@ -649,6 +654,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||betweenbrr.com^
 ||beyondpastpsst.com^
 ||binswim.com^
+||biscuitmamas.com^
 ||blahorderly.com^
 ||blahunless.com^
 ||blahwhoever.com^
@@ -708,6 +714,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||bubblynest.mobi^
 ||bubblyrabbit.pro^
 ||bubblywater.biz^
+||buffalospruce.com^
 ||buffaloviolet.com^
 ||butcornyyet.com^
 ||buticksplurge.com^
@@ -1276,6 +1283,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||mothdesert.com^
 ||mountainmoon.me^
 ||mountainwillow.pro^
+||mountainzenith.mobi^
 ||mousestone.biz^
 ||naturalloaf.pro^
 ||naturalotter.info^
@@ -1556,6 +1564,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||splendidanise.com^
 ||splendidaspen.com^
 ||splendidlinen.com^
+||splendidraven.org^
 ||splendidstone.com^
 ||splendidwave.com^
 ||springinure.com^
@@ -2988,7 +2997,7 @@ laleggepertutti.it#$#replace-argument TextEncoder.prototype.encode 0 '/([;]const
 @@||securepubads.g.doubleclick.net/gampad/ads*&output=ldjh&$xmlhttprequest,domain=giphy.com
 giphy.com#$#tmp-empty-gam-response
 ! #CV-5018
-bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read MutationObserver; abort-on-property-read document.currentScript false; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/init; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/status; replace-argument Symbol.for 0 '/^_(?:adblock_report|page_init|frame_init)_flag$/' __aub_globals; override-property-read DOMStringMap.prototype.unblock 9 false; replace-fetch-response '/"accountMeta":/' '!' '"rules":'; override-property-read Navigator.prototype.userAgent googlebot false; override-property-read navigator.userAgent googlebot false; abort-on-iframe-property-read navigator.userAgent; replace-outbound-value Element.prototype.getAttribute /^1$/ 9 '' '' -static.; replace-argument JSON.parse 0 '/"accountMeta":/' '!'; replace-outbound-value JSON.stringify '/^\\{.*"(?:i":"(?:init|status)"|t":"https?:\\/\\/).*\\}$/' '!' '' '' /\\.workers\\.dev\\//
+bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read MutationObserver; abort-on-property-read document.currentScript false; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/init; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/status; replace-argument Symbol.for 0 '/^_(?:adblock_report|page_init|frame_init)_flag$/' __aub_globals; override-property-read DOMStringMap.prototype.unblock 9 false; replace-fetch-response '/"accountMeta":/' '!' '"rules":'; override-property-read Navigator.prototype.userAgent googlebot false; override-property-read navigator.userAgent googlebot false; abort-on-iframe-property-read navigator.userAgent; replace-outbound-value Element.prototype.getAttribute /^1$/ 9; replace-argument JSON.parse 0 '/"accountMeta":/' '!'; replace-outbound-value JSON.stringify '/^\\{.*"(?:i":"(?:init|status)"|t":"https?:\\/\\/).*\\}$/' '!'; abort-on-property-read googletag; replace-argument fetch 0 '/^https:[/][/][^/?#]+[/][?](?=(?:[a-z0-9]{1,6}=[a-z0-9]*[-._][a-z0-9]*&){2,})/' 'https://0.0.0.0/?'
 bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read DocumentFragment.prototype.querySelectorAll; replace-outbound-value TextDecoder.prototype.decode /^[{]"accountMeta":/ !; prevent-element-src-loading script /^https:[/][/][^/]+[/][^/.?#]+[.]js$/
 ||workers.dev^$third-party,domain=bedienungsanleitu.ng|bruksanvisni.ng|bruksanvisningpdf.no|handleidi.ng|hasznalati-utasitasok.hu|huang-dan.vn|instrukcjaobslugipdf.pl|juhend.ee|kayttooh.je|kullanimkilavuzu.com.tr|manual.ar|manual.bo|manual.com.ve|manual.cr|manualdeinstructiuni.ro|manual.do|manual.ec|manualeduso.it|manualeitaliano.it|manuales.com.co|manuales.mx|manual.gt|manual.hn|manual.md|manual.nz|manual.pa|manualpdf.cl|manualpdf.co.il|manualpdf.com.br|manualpdf.es|manualpdf.in|manualpdf.pt|manualpdf.us|manual.pe|manua.ls|manuals.ca|manuals.co.uk|manualsearcher.com|manual.sv|manualypdf.cz|modesdemploi.fr|pdfmanualer.dk|petunjuk.co.id|prirocnikpdf.si|prirucky.sk|prirucnici.hr|rokasgramataspdf.lv|uputstvo.rs|usermanuals.au|vadovaspdf.lt|xn----2lbcmca4cdtsdb1c.gr|xn--80aaexjatkpdggghih8b1a2yhv.com.ua|xn--80adah2aybmok5f.bg|xn--80aweql3c59aea5q.xn--80ao21a|xn--cck4d8b3a5a.jp|xn--pgbibcr5haie7b.xn--ngbc5azd|xn--vg1b14l6tk.xn--3e0b707e
 /^https:\/\/[^\/]+\/(init|status)\?(code=[^&]+&)?sk=[a-z0-9]+/$domain=bedienungsanleitu.ng|bruksanvisni.ng|bruksanvisningpdf.no|handleidi.ng|hasznalati-utasitasok.hu|huang-dan.vn|instrukcjaobslugipdf.pl|juhend.ee|kayttooh.je|kullanimkilavuzu.com.tr|manual.ar|manual.bo|manual.com.ve|manual.cr|manualdeinstructiuni.ro|manual.do|manual.ec|manualeduso.it|manualeitaliano.it|manuales.com.co|manuales.mx|manual.gt|manual.hn|manual.md|manual.nz|manual.pa|manualpdf.cl|manualpdf.co.il|manualpdf.com.br|manualpdf.es|manualpdf.in|manualpdf.pt|manualpdf.us|manual.pe|manua.ls|manuals.ca|manuals.co.uk|manualsearcher.com|manual.sv|manualypdf.cz|modesdemploi.fr|pdfmanualer.dk|petunjuk.co.id|prirocnikpdf.si|prirucky.sk|prirucnici.hr|rokasgramataspdf.lv|uputstvo.rs|usermanuals.au|vadovaspdf.lt|xn----2lbcmca4cdtsdb1c.gr|xn--80aaexjatkpdggghih8b1a2yhv.com.ua|xn--80adah2aybmok5f.bg|xn--80aweql3c59aea5q.xn--80ao21a|xn--cck4d8b3a5a.jp|xn--pgbibcr5haie7b.xn--ngbc5azd|xn--vg1b14l6tk.xn--3e0b707e
@@ -5169,7 +5178,7 @@ otomoto.*,otodom.*#$#abort-on-property-read Baxter.targeting.ad_price; abort-on-
 otodom.*#$#hide-if-matches-xpath './/div[style[contains(text(), "Reklama")]]'
 otodom.*#$#hide-if-matches-xpath './/div[@*[starts-with(name(), "data-") and contains(., "baxter-slot")]]/parent::div[@*[starts-with(name(), "data-") and contains(.,"AdUnit") or contains(.,"SidebarAdContainer")]]'
 ! #RM-117
-pinterest.*,~ads.pinterest.com#$#replace-outbound-value String.fromCharCode '"is_promoted":true' ''
+pinterest.*,~ads.pinterest.com#$#replace-argument RegExp.prototype.exec 0 '/^.*"is_?[pP]romoted":true.*$/s' ''
 ! #RM-167
 ! HP&PP
 tokopedia.com#$#hide-if-contains /^Ad$/ 'div[data-testid^="divProductGrid"], div[data-testid^="divProduct"]>div' 'div>div[class][data-testid][data-action]>div[data-testid] a span[data-testid]'
@@ -5409,6 +5418,7 @@ open.spotify.com#$#use-blob
 ||777beta.net^
 ||8080inbroadband.com^
 ||890broadwave.com^
+||926aca5f98.com^
 ||93n6tx.net^
 ||94summary.net^
 ||99gt8.com^
@@ -5446,7 +5456,6 @@ open.spotify.com#$#use-blob
 ||akrabatable.com^
 ||alaryrousts.com^
 ||aleckspales.cfd^
-||alenchavel.com^
 ||algarotfixated.com^
 ||algazelatuami.com^
 ||algediduala.com^
@@ -5717,6 +5726,7 @@ open.spotify.com#$#use-blob
 ||detergesateens.com^
 ||detinetcallant.com^
 ||deusvardy.com^
+||dewwormyoni.com^
 ||dhunchifidia.com^
 ||diagnosedecorationvideotape.com^
 ||diamberproetid.com^
@@ -5743,6 +5753,7 @@ open.spotify.com#$#use-blob
 ||dolesdao.com^
 ||doletenantregards.com^
 ||donsshims.cfd^
+||doodledshackle.com^
 ||dopiestdappled.com^
 ||dormiebevue.com^
 ||drainedrerolls.com^
@@ -6016,6 +6027,7 @@ open.spotify.com#$#use-blob
 ||intentiontrunkfundamental.com^
 ||intortarguing.com^
 ||iodolruddock.com^
+||iosusclient.icu^
 ||iporngay.com^
 ||iridialachkan.com^
 ||irisingchinky.com^
@@ -6057,6 +6069,8 @@ open.spotify.com#$#use-blob
 ||kiackhaulmy.com^
 ||kialeesewster.com^
 ||kiki18.com^
+||kindleinstance.com^
+||kindlynet.com^
 ||kingdomparlor.com^
 ||knaveryclithe.com^
 ||kolhozclarain.com^
@@ -6064,8 +6078,10 @@ open.spotify.com#$#use-blob
 ||korunaunbrand.com^
 ||kosseanmudpack.com^
 ||kueunpick.com^
+||kuichuavisibly.cfd^
 ||labrosehomburg.com^
 ||laceratereceiptworkman.com^
+||lacworktoitish.com^
 ||lakeletbothria.com^
 ||lancetsupflow.com^
 ||landslidegraphsystems.com^
@@ -6262,7 +6278,6 @@ open.spotify.com#$#use-blob
 ||peccaryentraps.com^
 ||peeredupseize.com^
 ||pelickhereon.com^
-||penlikejalapa.com^
 ||pepscarn.com^
 ||performanceingredientgoblet.com^
 ||persinners.com^
@@ -6296,6 +6311,7 @@ open.spotify.com#$#use-blob
 ||pricinganalytics.cfd^
 ||pricingdione.com^
 ||primary808.net^
+||priscanwillawa.com^
 ||prism-drift-cdn-46.workers.dev^
 ||prism-marble-cdn-48.workers.dev^
 ||prizefamily.com^
@@ -6533,7 +6549,6 @@ open.spotify.com#$#use-blob
 ||tattvaballute.com^
 ||taujubarb.com^
 ||tauliabridler.com^
-||tayraoughted.com^
 ||tearyfotive.com^
 ||teenerdormer.com^
 ||teheewhuskie.rest^
@@ -6581,6 +6596,7 @@ open.spotify.com#$#use-blob
 ||towerloftier.com^
 ||townistchechia.com^
 ||tqbjevhkgw.icu^
+||traumatic-smell.com^
 ||treetopwynn.cfd^
 ||trekrollresist.com^
 ||trickysnivey.com^
@@ -6629,9 +6645,9 @@ open.spotify.com#$#use-blob
 ||usrpubtrk.com^
 ||utensilpousse.com^
 ||uttergleeks.com^
-||uvroudornick.com^
 ||vaisyabam.com^
 ||valesbraises.com^
+||varvesstekan.com^
 ||vd.7vid.net^
 ||vector26060.com^
 ||verdedagon.com^
@@ -6683,6 +6699,7 @@ open.spotify.com#$#use-blob
 ||woodsytenline.com^
 ||worbledeess.com^
 ||wormierfiver.com^
+||wreckedulpan.com^
 ||wurreseek.com^
 ||xcafuqqbgb.icu^
 ||xiafqtaswh.icu^
@@ -6691,6 +6708,7 @@ open.spotify.com#$#use-blob
 ||yakanorby.com^
 ||yakdudism.com^
 ||yallowafridi.com^
+||yamaexchange.com^
 ||yawnfulharpa.com^
 ||yb28b.com^
 ||ydstinkle.com^
