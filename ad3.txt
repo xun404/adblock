@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: qenKxGo4CY5F2DtH/N1KiA
+! Checksum: +/VjBozqY5RM33y8R81yGA
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612240724
-! Last Modified: 2026年12月24日 07:24
+! Version: 202612241136
+! Last Modified: 2026年12月24日 11:36
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -1317,6 +1317,10 @@ newduba.cn###jq_youxi
 ||trafficmanager.net/o.js
 ||t763tnrfrj.com^
 ||likfyuha1h.com^
+||interesting29.com^
+||c13yw0ft3l.com^
+||vohhkihneg.icu^
+||nowcuebnkd.icu^
 ||pdzbn1oe3.com^
 ||w9ogmsbey.com^
 ||literate35.com^
@@ -17441,6 +17445,7 @@ fqsousou.com,kengso.com#@#.user-share
 @@/share/js/*$domain=yunpanjingling.com
 @@/social-share.$domain=patentguru.com
 @@/wp-content/*/social_$domain=servercat.me
+@@||wegame.com.cn/helper/$generichide
 @@||126.net/163/frontend/share/js/
 @@||189.cn^*/shareBox.
 @@||aliyundrive.com^*/share_link/$xmlhttprequest
@@ -20281,6 +20286,7 @@ m.babytree.com##script + a[class]
 /analytics/click?
 /analytics/collect?
 /analytics/comscore.js
+/analytics/data-collector.
 /analytics/dist/analytics.min.js
 /analytics/embed/*
 /analytics/event$domain=~app.diagrams.net
@@ -28012,6 +28018,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||analytics.favcy.com^
 ||analytics.firespring.com^
 ||analytics.foresee.com^
+||analytics.formassembly.com^
 ||analytics.formstack.com^
 ||analytics.genial.ly^
 ||analytics.getlimy.ai^
@@ -30373,6 +30380,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||static.parsely.com^$third-party
 ||static.rebelboost.com/tracking/
 ||static.shopmy.us/Affiliates/sms_aff_clicktrack.js
+||static.slatecdn.net/mixpanel/
 ||staticmoly.me/metric.php
 ||statistics.tattermedia.com^
 ||statistics.wibiya.com^
@@ -34540,7 +34548,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stat.vulkanvegas.com^
 ||static-assets.vinted.com/datadome/
 ||static.foxnews.com/static/leap/sites/fnc/metrics.js
-||static.slatecdn.net/mixpanel/$script,domain=shots.net
 ||statista.com/data/ptm.gif
 ||statistics.darkreader.app^
 ||statistics.streamdav.com^
