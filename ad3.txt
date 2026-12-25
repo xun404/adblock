@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: F17RR6bEALWNcaA5JoBLwQ
+! Checksum: GW8LGyvT0d9XNZ7MfqYfPQ
 ! Title: AdFilters
 ! Expires: 12 hours
-! Version: 202612252302
-! Last Modified: 2026年12月25日 23:02
+! Version: 202612260446
+! Last Modified: 2026年12月26日 04:46
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance、EasyPrivacy，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -22862,6 +22862,7 @@ m.babytree.com##script + a[class]
 /web-pixel-shopify-app-pixel@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
+/web-reports?context=
 /web-vitals-analytics.js
 /web-vitals-ga4.js
 /web-vitals-with-attribution.js
@@ -28264,6 +28265,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||appspot.com/take?
 ||appspot.com/track-analytics-event
 ||appvtexio.weni.ai/pixel.js
+||aptimesi.cmsfly.com^
 ||aramuz.net/frontapi/*/analyticsEvent?
 ||arc.pub/clavis/training/events
 ||arclk.net/trax?
@@ -34287,6 +34289,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||prop.astonvillanews.co.uk^
 ||proporn.com/ajax/log/
 ||proxima.midjourney.com^
+||ps.log.rw^
 ||psychcentral.com/api/drivers/
 ||pt.blubrry.com^
 ||public.tableau.com/inst?v=
@@ -72720,6 +72723,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||logcollector.note.com^
 ||logql.yahoo.co.jp^
 ||m-oo-m.com/data/report/
+||m-tag.tver.jp^
 ||majikichi.com/js/tracking.js
 ||mangaraw.to/api/v1/view/
 ||masutabe.info/js/access.js
