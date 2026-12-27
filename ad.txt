@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: Jzk32OcWFZTh/mEwpGh3ng
+! Checksum: khQJAP7R68rZQEv1qKDwQg
 ! Title: My AdFilters
 ! Expires: 12 hours
-! Version: 202612271420
-! Last Modified: 2026年12月27日 14:20
+! Version: 202612272150
+! Last Modified: 2026年12月27日 21:50
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自乘风视频广告过滤规则、EasylistChina、EasylistLite、CJX'sAnnoyance
 ! 并补充了贴吧过滤规则，感谢各位前辈的分享！
@@ -757,9 +757,6 @@ tieba.baidu.com##.tuijian-wrap
 /ikanfan/b.js
 /ikanfan/i.js
 /images//ads/*
-/images/mobileads*.jpg
-/images/segucrwj*.gif
-/images/segucrwj*.jpg
 /images/ta1234.js
 /ina_ad_
 /index.php/Customize/list?params=
@@ -1710,7 +1707,6 @@ newduba.cn###jq_youxi
 ##a[href^="javascript:gl012"] + img
 ##a[id][href*="/?aff="]
 ##a[id][href*="/?register="]
-##a[onclick$="'clicked', 'ad');"]
 ##a[onclick*="open"] > img[src*=".dailygn.com/"]
 ##a[target="_blank"] > img.king
 ##a[target="_blank"] > img[src*=".ikstatic.cn"][style="width:100%;height:100%"]
@@ -1749,6 +1745,7 @@ newduba.cn###jq_youxi
 ##.banner-slot-wrap[style^="margin-top:8px;margin-bottom:"]
 ##.nav-link[name="temp_ad_adcontrol"]
 ###main #sad
+###wrapA .ad-banner
 !----------------------------------Ads-Union----------------------------------!
 ##a[href*="/122.51.121.126:"]
 ##a[href*="/137.220.194.105:"]
@@ -1766,6 +1763,10 @@ newduba.cn###jq_youxi
 ||historical18.com^
 ||1kbo6pgdp.com^
 ||u6gfrh3p5.com^
+||popailhncb.icu^
+||wq8rvjdy7.com^
+||rm6e90ktz.com^
+||v15j7fju9.com^
 ||hhv2yvch1v.com^
 ||95m7senopw.com^
 ||honeymoon25.com^
@@ -6576,10 +6577,6 @@ $third-party,xmlhttprequest,domain=subhd.tv|subhdtw.com|zzzzz688.com
 /images/*gamble$domain=tvboxnow.com
 /Images/ak47/*$domain=hanzify.net|hanzify.org
 /images/content/1436/*$domain=chineseinla.com
-/images/masha*.gif
-/images/masha*.png
-/images/sgcrwj*.gif
-/images/sgcrwj*.jpg
 /img/skin/*_bg.$domain=firefox.com.cn|firefoxchina.cn
 /img/skin/tao$domain=firefox.com.cn|firefoxchina.cn
 /jquery.modal.$domain=1909.me|8se.me
