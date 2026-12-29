@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Checksum: PRta+Dfp6YxuLCIuEsomuw
+! Checksum: 9BemvZNYTs3EeMjeOGBgrg
 ! Title: edentwCustom
 ! Expires: 12 hours
-! Version: 202612291248
-! Last Modified: 2026年12月29日 12:48
+! Version: 202612292151
+! Last Modified: 2026年12月29日 21:51
 ! Homepage: https://adf.minggo.eu.org
 ! 本规则合并自Adblock Warning Removal List、ABP filters、anti-adblock-killer-filters，感谢各位大大的分享！
 ! 仅合并规则，未做其余任何处理
@@ -517,6 +517,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||ablebarn.com^
 ||ablebath.info^
 ||ablechime.com^
+||abletomato.com^
 ||aboardyahoo.com^
 ||abovesave.com^
 ||abseilick.com^
@@ -603,6 +604,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||amusingcomet.biz^
 ||amusingdish.biz^
 ||amusingengine.me^
+||amusinglilac.org^
 ||anenstdecodenear.com^
 ||angrilybefore.com^
 ||annualrallybran.com^
@@ -671,6 +673,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||bestangle.me^
 ||bestangle.pro^
 ||bestdahlia.com^
+||besteagle.info^
 ||bestzebra.mobi^
 ||betterbonnet.pro^
 ||betterbonnet.tech^
@@ -680,6 +683,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||beyondpastpsst.com^
 ||binswim.com^
 ||biscuitmamas.com^
+||bisonpond.mobi^
 ||bisonrainstorm.com^
 ||blahorderly.com^
 ||blahunless.com^
@@ -776,6 +780,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||carefulcoffee.info^
 ||carefulcoffee.org^
 ||carefulmeadow.info^
+||carefulmeadow.mobi^
 ||carefulorchid.com^
 ||carefulpearl.com^
 ||carefultiger.com^
@@ -878,6 +883,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||coolbonsai.com^
 ||coolgarden.mobi^
 ||coolgarden.pro^
+||coolplume.info^
 ||coolsphere.biz^
 ||coralbrook.pro^
 ||coralrainbow.biz^
@@ -1142,6 +1148,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||gloriousberry.info^
 ||gloriousberry.pro^
 ||gloriouscarpet.com^
+||gloriouscookie.pro^
 ||gloriousdenim.pro^
 ||glowingcrayon.com^
 ||glowinghoney.mobi^
@@ -1175,6 +1182,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||gratefulfinch.com^
 ||gratefulhill.biz^
 ||gratefulmeadow.info^
+||gratefulpencil.com^
 ||greatboard.info^
 ||greatcello.com^
 ||greatchime.mobi^
@@ -1400,6 +1408,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||misreportmeh.com^
 ||mistshell.biz^
 ||mmmcatalyst.com^
+||modernanise.info^
+||modernanise.pro^
 ||moderndish.me^
 ||modernmoth.com^
 ||modestblock.com^
@@ -1523,6 +1533,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||planetisland.biz^
 ||plantdahlia.com^
 ||plantviolet.com^
+||playfulavenue.biz^
 ||playfulbuffet.com^
 ||playfulcabin.pro^
 ||playfulglove.com^
@@ -1608,6 +1619,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||reliablecandle.com^
 ||reliablecherry.com^
 ||reliablecrown.com^
+||reliablehelmet.com^
 ||reliablelinen.com^
 ||reliableorange.com^
 ||reliablepapaya.com^
@@ -1880,6 +1892,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||upwardlywell.com^
 ||usefulblock.com^
 ||usefulgate.biz^
+||usefullilac.com^
 ||usefulmetal.com^
 ||usefulorchid.com^
 ||usefulotter.com^
@@ -3781,6 +3794,7 @@ mega4upload.net,jouasbgo.com,gosbagotui.com,fileguard.cc,kaa.al,movielinkbd.*,an
 lnk.news#$#timer-override 0 redirectPage noop timeout
 ! MISC
 x.com#$#json-prune 'data.{}.home_timeline_urt.instructions.[].entries.[-].content.content.promotion data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotion data.search_by_raw_query.search_timeline.timeline.instructions.[].entries.[-].content.content.promotion'; json-prune 'data.{}.home_timeline_urt.instructions.[].entries.[-].content.content.promotedMetadata data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotedMetadata data.search_by_raw_query.search_timeline.timeline.instructions.[].entries.[-].content.content.promotedMetadata'; json-prune 'data.{}.home_timeline_urt.instructions.[].entries.[-].content.itemContent.promotedMetadata data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.itemContent.promotedMetadata data.search_by_raw_query.search_timeline.timeline.instructions.[].entries.[-].content.itemContent.promotedMetadata'
+x.com#$#json-prune '[].result.value.data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.itemContent.promotedMetadata'
 airsoftmilsimnews.com#$#abort-on-property-read td_ad_background_click_target
 bagas31.info#$#abort-on-property-write atob
 gogoanimes.*,rarbg.to,rarbg2019.org,rarbgaccess.org,rarbgdata.org,rarbgget.org,rarbggo.org,rarbgmirror.com,rarbgmirror.org,rarbgmirrored.org,rarbgproxy.org,rarbgprx.org,rarbgto.org,rarbgunblock.com#$#abort-on-property-read LieDetector
@@ -4299,8 +4313,8 @@ www.facebook.com,web.facebook.com#$#hide-if-matches-xpath './/div[@role="feed"]/
 www.facebook.com,web.facebook.com#$#hide-if-matches-xpath './/div[@aria-labelledby and @aria-describedby]//span//div[@class][@role][contains(., "Anzeige") or contains(., "Sponsored") or contains(., "Sponsorlu") or contains(., "Gesponsert") or contains(., "Patrocinado") or contains(., "Sponsorisé") or contains(., "Commandité") or contains(., "Gesponsord") or contains(., "Sponsorowane") or contains(., "Publicidad") or contains(., "Sponsrad") or contains(., "Sponsoreret") or contains(., "Sponsoroitu") or contains(., "Sponsa") or contains(., "Sponset") or contains(., "Sponsorizat") or contains(., "Bersponsor") or contains(., "Ditaja") or contains(., "Sponsorizzato") or contains(., "May Sponsor") or contains(., "Реклама") or contains(., "贊助") or contains(., "赞助内容") or contains(., "ได้รับการสนับสนุน") or contains(., "Được tài trợ") or contains(., "प्रायोजित") or contains(., "دارای پشتیبانی مالی") or contains(., "تمويل شوي") or contains(., "সৌজন্যে") or contains(., "مُموَّل") or contains(., "سپانسرڈ") or contains(., "ממומן") or contains(., "Hirdetés") or contains(., "ಪ್ರಾಯೋಜಿತ")]/ancestor::div[@aria-labelledby and @aria-describedby]'
 www.facebook.com,web.facebook.com#$#json-prune 'require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.node require.0.3.0.__bbox.require.[-].3.1.__bbox.result.data.node.story.sponsored_data.ad_id'
 www.facebook.com,web.facebook.com#$#json-override 'jsonpath($..news_feed.edges[?(@.node.comet_sections.context_layout.story.comet_sections.metadata.0.__typename=="CometStorySponsoredLabelStrategy")].node)' null '' /CometStorySponsoredLabelStrategy/
-www.facebook.com,web.facebook.com#$#json-override 'jsonpath($.*.data.node)' null '' '/^(?![^]*\\s{64}[\\]}]*$)[^]*(?:CometStorySponsoredLabelStrategy|"th_dat_spo":\\{)/'
-www.facebook.com,web.facebook.com#$#json-override 'jsonpath($..__bbox.result.data.node)' null '' '/^(?![^]*\\s{64}[\\]}]*$)[^]*(?:CometStorySponsoredLabelStrategy|"th_dat_spo":\\{)/'
+www.facebook.com,web.facebook.com#$#json-override 'jsonpath($..__bbox.result.data.node)' null '' '/^(?![^]*\\s{999}[\\]}]*$)[^]*(?:CometStorySponsoredLabelStrategy|"th_dat_spo":\\{)/'
+www.facebook.com,web.facebook.com#$#json-override 'jsonpath($.*.data.node)' null '' '/^(?![^]*\\s{999}[\\]}]*$)[^]*(?:CometStorySponsoredLabelStrategy|"th_dat_spo":\\{)/'
 www.facebook.com,web.facebook.com#$#replace-argument JSON.parse 0 '/min_gap_from_top_rules(\\\\?)"\\s*:\\s*\\{([^}]+)\\}/' 'min_gap_from_top_rules$1":{$2,$1"5$1":99999}'
 www.facebook.com,web.facebook.com#$#hide-if-contains-visible-text /^(?:[Aa][Dd]|Sponsored|esondSpored|.*Spored.*|(?=.*[sS])(?=.*[pP])(?=.*[oO])(?=.*[rR])(?=.*[dD])[a-zA-Z]+)$/ 'div[aria-posinset]' 'div[aria-posinset] a[href^="?"] span:not([style*="top"])'
 www.facebook.com,web.facebook.com#$#hide-if-contains-visible-text /^[^A-Za-z0-9]*(?:(?:[AaDd][^A-Za-z0-9]*){2,3}|(?:[SsPpOoNnRrIiEeDdÉé][^A-Za-z0-9]*){9,11}|(?:[CcOoMmAaNnDdIiTtÉéEe][^A-Za-z0-9]*){9,11}|(?:[PpAaTtRrOoCcIiNnDdEe][^A-Za-z0-9]*){10,12}|(?:[BbEeRrSsPpOoNn][^A-Za-z0-9]*){9,11}|(?:[SsPpOoNnRrIiZzAaTtEe][^A-Za-z0-9]*){12,14}|(?:[SsPpOoNnRrOoWwAaEe][^A-Za-z0-9]*){11,13}|(?:[ĐđƯưỢợCcTtÀàIiRr][^A-Za-z0-9]*){9,11})$/i 'div[aria-posinset]' 'div[aria-posinset] a[href^="?"], div[aria-posinset] a[href="#"]'
@@ -4318,17 +4332,19 @@ www.facebook.com,web.facebook.com#$#hide-if-contains '/^[^A-Za-z0-9]*(?:Sponsore
 www.facebook.com,web.facebook.com#$#hide-if-contains '/^[^A-Za-z0-9]*(?:Sponsored|Ad|Sponsorisé|Commandité|Patrocinado|Bersponsor|Sponsorizzato|Sponsorowane|Hirdetés|Được tài trợ)[^A-Za-z0-9]*$/' 'div[aria-posinset]' 'div[aria-posinset] use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^'
 www.facebook.com,web.facebook.com#$#hide-if-contains '/^[^A-Za-z0-9]*(?:Sponsored|Ad|Sponsorisé|Commandité|Patrocinado|Bersponsor|Sponsorizzato|Sponsorowane|Hirdetés|Được tài trợ)[^A-Za-z0-9]*$/' 'div[aria-posinset]' 'div[aria-posinset] use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^'
 www.facebook.com,web.facebook.com#$#hide-if-contains '/^[^A-Za-z0-9]*(?:Sponsored|Ad|Sponsorisé|Commandité|Patrocinado|Bersponsor|Sponsorizzato|Sponsorowane|Hirdetés|Được tài trợ)[^A-Za-z0-9]*$/' 'div[aria-posinset]' 'div[aria-posinset] use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^'
+www.facebook.com,web.facebook.com#$#hide-if-contains '/^[^A-Za-z0-9]*(?:Sponsored|Ad|Sponsorisé|Commandité|Patrocinado|Bersponsor|Sponsorizzato|Sponsorowane|Hirdetés|Được tài trợ)[^A-Za-z0-9]*$/' 'div[aria-posinset]' 'div[aria-posinset] use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^use^^svg^^'
 ! rp
 www.facebook.com,web.facebook.com#$#json-override 'jsonpath($..instream_video_ad_breaks_comet)' null '' /"instream_video_ad_breaks_comet":\{/
 ! mp
 www.facebook.com,web.facebook.com#$#hide-if-matches-xpath '//div[text()[contains(., "Ad") or contains(., "Patrocinado") or contains(., "Patrocinat") or contains(., "Bersponsor") or contains(., "Commandité") or contains(., "Ditaja") or contains(., "Gesponsert") or contains(., "Gesponsord") or contains(., "Sponsras") or contains(., "Publicidad") or contains(., "Sponsoreret") or contains(., "Sponsoreeritud") or contains(., "Sponset") or contains(., "Sponsored") or contains(., "Sponsorisé") or contains(., "Sponsorizat") or contains(., "Sponsorizzato") or contains(., "Anzeige") or contains(., "Sponsorlu") or contains(., "Sponsorowane") or contains(., "Реклама") or contains(., "ממומן") or contains(., "مُموَّلة") or contains(., "دارای پشتیبانی مالی") or contains(., "سپانسرڈ") or contains(., "مُموَّل") or contains(., "प्रায়োজিত") or contains(., "সৌজন্যে") or contains(., "ได้รับการสนับสนุน") or contains(., "内容") or contains(., "贊助") or contains(., "Sponsoroitu") or contains(., "May Sponsor") or contains(., "Được tài trợ") or contains(., "ಪ್ರಾಯೋಜಿತ") or contains(., "स्पॉन्सर्ड") or contains(., "広告") or contains(., "赞助内容") or contains(., "Рэклама") or contains(., "Sponzorirano") or contains(., "La maalgeliyey") or contains(., "Geborg") or contains(., "Reklam") or contains(., "Plaćeni oglas") or contains(., "광고") or contains(., "Χορηγούμενη") or contains(., "স্পনসর্ড") or contains(., "প্রায়োজিত") or contains(., "സ്പോൺസർ ചെയ്തത്") or contains(., "സ്പോൺസർചെയ്തത്") or contains(., "ਸਰਪ੍ਰਸਤੀ ਪ੍ਰาਪਤ") or contains(., "ਸਰਪ੍ਰਸਤੀਪ੍ਰਾਪਤ") or contains(., "මුදල් ගෙවා ප්රචාරය කරන ลදි") or contains(., "විළ]") or contains(., "Спонсорирано") or contains(., "Спонзорисано") or contains(., "ܒܘܕܩܐ ܡܡܘܘܢܐ") or contains(., "Reklamo") or contains(., "Hirdetés") or contains(., "Sponsitud") or contains(., "Sponzorováno") or contains(., "Apmaksāta reklāma") or contains(., "Urraithe") or contains(., "Kostað")]][not(ancestor::div[@role="listitem"])][ancestor::div[@role="main"]]/ancestor::a[@href][@role="link"][@tabindex][1]/ancestor::div[2]/../parent::div/span'
-www.facebook.com,web.facebook.com#$#json-override 'jsonpath($..[?(@.node.__typename=="MarketplaceFeedAdStory")].node)' null '' '/^(?![^]*\\s{64}[\\]}]*$)[^]*MarketplaceFeedAdStory/'
+www.facebook.com,web.facebook.com#$#json-override 'jsonpath($..[?(@.node.__typename=="MarketplaceFeedAdStory")].node)' null '' '/^(?![^]*\\s{999}[\\]}]*$)[^]*MarketplaceFeedAdStory/'
 ! sb
+www.facebook.com,web.facebook.com#$#replace-argument JSON.parse 0 '/"__typename":"\\w+"(,"item_collection":\\{"nodes":\\[\\{"rhc_ad")/' '"__typename":"CometNoopTile"$1'
 www.facebook.com,web.facebook.com#$#json-override 'jsonpath($..gutterPanes.paneTiles)' emptyArray '' /rhc_ad/
 www.facebook.com,web.facebook.com#$#hide-if-matches-xpath './/div[@role="complementary"]//a[contains(@rel,"nofollow")]//img[@*[starts-with(name(),"data-") and string-length(translate(.,"abcdefghijklmnopqrstuvwxyz0123456789",""))=0 and contains("abcdefghijklmnopqrstuvwxyz",substring(.,1,1)) and contains("abcdefghijklmnopqrstuvwxyz",substring(.,string-length(.),1))]]/ancestor-or-self::div[contains(@class,"x1n2onr6")][2]/parent::div[1]/..'
 ! sp
 www.facebook.com,web.facebook.com#$#race start; hide-if-contains-visible-text /[Sponsred]{9}|[Gesponrtd]{10}|[Sponrisé]{10}|[Comandité]{9}|[Publicda]{10}|[Sponsrwae]{12}|[Patrocind]{11}|[Sponsrizat]{13}|[Anzeig]{6}/ 'div[role=feed] div[role=article]' a[href^="?__cft__"]; race stop;
-www.facebook.com,web.facebook.com#$#json-override 'jsonpath($..serpResponse.results.edges[?(@.rendering_strategy.__typename=="SearchResultsAdRenderingStrategy")].rendering_strategy)' null '' '/^(?![^]*\\s{64}[\\]}]*$)[^]*SearchResultsAdRenderingStrategy/'
+www.facebook.com,web.facebook.com#$#json-override 'jsonpath($..serpResponse.results.edges[?(@.rendering_strategy.__typename=="SearchResultsAdRenderingStrategy")].rendering_strategy)' null '' '/^(?![^]*\\s{999}[\\]}]*$)[^]*SearchResultsAdRenderingStrategy/'
 ! det
 www.facebook.com,web.facebook.com#$#override-property-read Env.xvsijlg4 false; override-property-read Env.qmzkvr8p false; override-property-read Env.x3m9kf2n false; override-property-read GHLDetectionUtilsPreludeSafe.isJSONParseShimmedImpl falseFunc;
 ! #CV-1313
@@ -4914,8 +4930,8 @@ www.diendancauduong.com#$#abort-on-property-read antiAdBlockerHandler
 xem20.net#$#json-prune props.children.[].props.tvc
 hh2d.top#$#abort-current-inline-script $ adblock
 tram3d.cam#$#abort-current-inline-script setTimeout appendChild
-cliphubs.com,viet69hayz.club,sexviet88.ink#$#abort-current-inline-script document.addEventListener pop
-/player/html.php?aid=*&video_id=*&referer=https*xnhau.hot*^$domain=xnhauvn.com
+cliphubs.com,viet69hayz.club#$#abort-current-inline-script document.addEventListener pop
+/player/html.php?aid=*&video_id=*&referer=https*xnhau.hot*^$domain=xnhau.tax
 pxhero.net#$#cookie-remover ads_num true
 truyenfull.live#$#override-property-read ads_show 0
 giovang.cash#$#json-prune 0.default_ads_video
@@ -4926,16 +4942,16 @@ animesub.site,anime47.best,hoctot.hocmai.vn,keysmatterinc.com,maclife.io,player.
 www.gvnvh18z.com#$#abort-current-inline-script Math
 xnxx-sex-videos.com#$#abort-current-inline-script setTimeout /window.location/
 xnxx-sex-videos.com#$#override-property-read user_out false
-anime47.best,clipvn.click,comong.info,forum.timfshare.com,sexhihi9x.biz,honghotduongpho.vn,mv.dailyphimz.com,mv.phimbathu.one,phimvs.sbs,qmhsex.cyou,quangcaoyenbai.com,quatvn.wtf,thefaplive.com,truyensieuhay.com,viet69z.website#$#abort-on-property-read document.cookie
+anime47.best,clipvn.click,comong.info,forum.timfshare.com,sexhihi3x.com,honghotduongpho.vn,mv.dailyphimz.com,mv.phimbathu.one,filmmoi.sbs,qmhsex.cyou,quangcaoyenbai.com,quatvn.wtf,thefaplive.com,truyensieuhay.com,viet69z.website#$#abort-on-property-read document.cookie
 metruyenchu.com#$#abort-on-property-write window.onclick
 linkneverdie.net,linkneverdie.top,linkneverdie2.com#$#abort-current-inline-script document.createElement optad; abort-on-property-read pushOnPageGala
 viet69z.top#$#abort-on-property-read Math.round
-buomtv.guru,sexmoinhat.pro,animehay18.site,cliphot69.digital,phimsexmoi3xs.net,damconuong.cafe,demo.14412882.com,doctruyen3qhub.co,dualeotruyenet.com,hentaivkl.pro,hhtq5.vip,qmanga.art,javtiful.com,luottruyen22.com,lxmanga.top,misskon.com,sexmupxinh.net,phim18hd.site,www.baprang2.com,hotphimxxxhay.com,quatvn.here,sayhentai.cx,ftscontent.com,sexdiary.club,streamvl.top,truyenqqko.com,truyenvn.sbs,vevocloud.com,viet69.menu,viet69vn.at,sexviet88z.org,www.sieutamphim.cloud,yurineko.*#$#abort-current-inline-script WebAssembly instantiate
-javgiga.wordpress.com,www.baprang2.com#$#abort-on-property-read localStorage
-xnhauvn.com#$#prevent-listener click /acquirecardedsullen|POPUNDER_INTERVAL|lastPopunderTime/; abort-current-inline-script document.addEventListener lastPopunderTime;
-xnhauvn.com#$#prevent-window-open /^/
+buomtv.guru,xxxphim.club,animehay18.site,cliphot69.digital,phimsexsuong3x.net,damconuong.cafe,demo.14412882.com,doctruyen3qhub.co,dualeotruyenet.com,hentaivkl.pro,hhtq5.vip,qmanga.art,javtiful.com,luottruyen22.com,lxmanga.top,misskon.com,sexmupxinh.cc,phim18hd.site,www.baprang4.com,hotphimxxxhay.com,quatvn.here,sayhentai.cx,solisearch.net,sexdiary.club,streamvl.top,truyenqqko.com,truyenvn.sbs,vevocloud.com,viet69.be,viet69vn.at,sexviet88z.org,www.sieutamphim.tech,yurineko.*#$#abort-current-inline-script WebAssembly instantiate
+javgiga.wordpress.com,www.baprang4.com#$#abort-on-property-read localStorage
+xnhau.tax#$#prevent-listener click /acquirecardedsullen|POPUNDER_INTERVAL|lastPopunderTime/; abort-current-inline-script document.addEventListener lastPopunderTime;
+xnhau.tax#$#prevent-window-open /^/
 animevietsub.zone,animevietsub.zone,tram3d.cam#$#abort-current-inline-script eval $._Eu
-www.baprang2.com#$#abort-current-inline-script document.createElement script
+www.baprang4.com#$#abort-current-inline-script document.createElement script
 dualeotruyenet.com#$#abort-current-inline-script document.addEventListener popunder
 lxmanga.top#$#abort-current-inline-script $ PopUnder
 www.toptruyenzone15.com#$#abort-current-inline-script Promise instance
@@ -4947,39 +4963,39 @@ cunghocvui.com#$#abort-current-inline-script document.addEventListener opened_wi
 yanhh3d.you,x.chinav.sex#$#abort-current-inline-script document.addEventListener opup
 www.toptruyenzone15.com#$#abort-current-inline-script setTimeout open
 www.pumpcrate.com#$#abort-current-inline-script addEvent popu
-www.sieutamphim.cloud,freeplayervideo.com,player-cdn.com,playhydrax.com,hopphim.online,streamc.xyz,qmhv3.fun,qmh.garden#$#override-property-read open noopFunc
+www.sieutamphim.tech,freeplayervideo.com,player-cdn.com,playhydrax.com,hopphim.online,streamc.xyz,qmhv3.space,qmh.garden#$#override-property-read open noopFunc
 abysscdn.com,freeplayervideo.com,player-cdn.com,playhydrax.com#$#abort-current-inline-script document.getElementById openPop
 nettruyenar.com#$#abort-on-property-read links
 hhvsub1.com#$#abort-current-inline-script WebAssembly globalThis
 hh3dhay.*#$#abort-current-inline-script Symbol /break|case/
 gocmod.com#$#abort-current-inline-script jQuery popup
-sexmupxinh.net#$#abort-on-property-read Cookies
-javhd.shop#$#abort-current-inline-script document.addEventListener Click
+sexmupxinh.cc#$#abort-on-property-read Cookies
 ios.codevn.net#$#abort-current-inline-script jQuery Popup
 laophatgia.fit#$#abort-current-inline-script document.getElementsByClassName reading-content
-www.sieutamphim.cloud#$#abort-on-property-write _$_d52e
+www.sieutamphim.tech#$#abort-on-property-write _$_d52e
 quatvn.here#$#abort-current-inline-script window.addEventListene localStorage
 checkscam.vn#$#abort-current-inline-script document.addEventListener open
 haysexvn.shop#$#abort-current-inline-script document.addEventListener adx
 clipphot.co#$#abort-current-inline-script document.addEventListener POP
 audiotruyenfull.com#$#abort-current-inline-script document.addEventListener ai_run
-audiotruyenfull.com,trumtruyen.xyz,www.baprang2.com#$#abort-current-inline-script setTimeout Aff
+audiotruyenfull.com,trumtruyen.xyz,www.baprang4.com#$#abort-current-inline-script setTimeout Aff
 subnhanh.plus#$#abort-current-inline-script $ pop
 quykhu.com#$#abort-current-inline-script document.addEventListener atob
 www.asu.baby#$#abort-on-property-read initialAdURLs
 cap3.video#$#prevent-listener click /setTimeout|e\\.target/; prevent-listener click d .art-control-fullscreen; prevent-listener fullscreenchange e.target;
 animehay18.site#$#prevent-listener click popup
-rophimz.cat,motphimz.to,phimmoic.vc#$#prevent-listener click ads
+rophimz.org.uk,motphimz.to,phimmoic.vc#$#prevent-listener click ads
 laodong.vn#$#abort-current-inline-script window.addEventListener AdBlock
 18tube.uk#$#abort-current-inline-script document.addEventListener ads
 motchillw.ac,fcloud.live#$#prevent-listener click links
 motchillw.ac#$#prevent-listener click sessionStorage
-qmhv3.fun,qmh.garden#$#abort-on-property-read sessionStorage
+qmhv3.space,qmh.garden#$#abort-on-property-read sessionStorage
 beatvn.online#$#abort-current-inline-script document.addEventListener Redirect
 onflix.lat#$#prevent-listener click fast_link
 tophim.rest#$#prevent-listener click pop
 vlxx.*#$#abort-on-property-write oc
 sofaflix.icu#$#prevent-window-open _blank
+sextb.net#$#prevent-listener visibilitychange resume
 ! *** abp-filters-anti-cv:RM.txt ***
 ! #RM-1
 tripadvisor.com#$#hide-if-matches-xpath './/a[contains(text(),"Sponsored")][@target="_blank"]/parent::div/ancestor::div[@class][2]'
@@ -5523,6 +5539,7 @@ dribbble.com#$#hide-if-matches-xpath '//li[@data-thumbnail-id][@data-boost-id!="
 dribbble.com#$#hide-if-contains /^\\s*(Promoted|Sponsored)\\s*$/ '[data-resume-user-card]' '[data-resume-user-card] drb-tooltip>*'
 ! #RM-234
 tiktok.com#$#json-prune 'itemList.[-].adLabelVersion itemList.[-].ad_info data.[-].item.adLabelVersion __DEFAULT_SCOPE__.{-}.itemInfo.itemStruct.adLabelVersion {-}.itemStruct.adLabelVersion __DEFAULT_SCOPE__.{}.abTestVersion.parameters.enable_ads'
+tiktok.com#$#json-prune 'item_list.[-].adLabelVersion item_list.[-].ad_info'
 ! #RM-58
 carrefour.es#$#hide-if-contains /^Patrocinado$/ 'div.x-root-container ^^sh^^ li.x-base-grid__item' 'div.x-root-container ^^sh^^ li.x-base-grid__item div.x-text2-sm'
 ! #RM-243
@@ -5688,6 +5705,7 @@ open.spotify.com#$#use-blob
 ||advancementpains.com^
 ||afghansmistral.com^
 ||afoundeprouder.com^
+||agalnesokia.rest^
 ||ageismssoning.com^
 ||agentrylaicise.com^
 ||aggromiler.com^
@@ -6018,6 +6036,7 @@ open.spotify.com#$#use-blob
 ||ecologystoter.com^
 ||ecosystemeo.com^
 ||edenizemortary.com^
+||eelpoutsparked.com^
 ||effic.pro^
 ||eheuaugen.cyou^
 ||eidersrettory.com^
@@ -6151,6 +6170,7 @@ open.spotify.com#$#use-blob
 ||glaucusworries.com^
 ||glazenrattoon.com^
 ||gloamsenceint.com^
+||gloomy-association.com^
 ||gloriouscottage.com^
 ||glucosesalique.com^
 ||glueyoutbox.com^
@@ -6182,7 +6202,6 @@ open.spotify.com#$#use-blob
 ||guilty-a.com^
 ||gulsachbevil.com^
 ||gummy-debt.com^
-||gundieembowed.com^
 ||gurjunbassia.com^
 ||gustierstrond.com^
 ||guyersludibry.cfd^
@@ -6193,6 +6212,7 @@ open.spotify.com#$#use-blob
 ||hambonejataco.com^
 ||harbor-quiet-cdn-98.workers.dev^
 ||hardyforges.com^
+||harnpannymphal.com^
 ||hattedfunaria.com^
 ||haviourfostell.com^
 ||haydntaal.com^
@@ -6224,7 +6244,6 @@ open.spotify.com#$#use-blob
 ||hooperguze.com^
 ||horefund.com^
 ||horsiergrassed.com^
-||hostchutney.com^
 ||hotcheslepton.com^
 ||hottedholster.com^
 ||hscollectedforms.net^
@@ -6343,7 +6362,6 @@ open.spotify.com#$#use-blob
 ||lawscrax.com^
 ||laymanesprit.com^
 ||lcqeurxbcj.icu^
-||leading-permit.com^
 ||leakyheliaea.cfd^
 ||leaninghaed.shop^
 ||lebbekperjury.com^
@@ -6390,7 +6408,6 @@ open.spotify.com#$#use-blob
 ||malwaaliquot.com^
 ||mambasscious.com^
 ||mamerstonto.com^
-||manawell.net^
 ||manhoodinvoluntaryplash.com^
 ||manipulativecommitment.com^
 ||maolmjnsxhry.com^
@@ -6456,6 +6473,7 @@ open.spotify.com#$#use-blob
 ||nevalyashka.link^
 ||newlyhalloed.com^
 ||newsboydurance.cfd^
+||newsmanbrunel.com^
 ||newtsbowk.com^
 ||nhanweigh.com^
 ||nincomunamply.com^
@@ -6542,7 +6560,6 @@ open.spotify.com#$#use-blob
 ||physicaldad.com^
 ||pianistmuttony.cfd^
 ||piewifezeke.com^
-||pikeletvaunts.com^
 ||pilesteroidprogramming.com^
 ||pilleustrig.com^
 ||pilotijuly.com^
@@ -6558,7 +6575,6 @@ open.spotify.com#$#use-blob
 ||popinacmolpe.com^
 ||portasluvish.com^
 ||portiasaigon.com^
-||posablebrawlie.com^
 ||potentymoa.com^
 ||prabblenutrify.com^
 ||predominantadmittancerustle.com^
@@ -6606,6 +6622,7 @@ open.spotify.com#$#use-blob
 ||randnedisain.com^
 ||rapid-university.com^
 ||raw-name.pro^
+||raziucehnnswvk.com^
 ||reaveorganum.com^
 ||reaveryreplan.com^
 ||rebopsmurly.com^
@@ -6985,7 +7002,6 @@ open.spotify.com#$#use-blob
 ||yogisgeishas.com^
 ||zaididingy.info^
 ||zakahbldr.com^
-||zanjerogisant.com^
 ||zapasizzard.com^
 ||zctdqxxbyz.icu^
 ||zealousimage.com^
